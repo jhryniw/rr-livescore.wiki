@@ -1,4 +1,4 @@
 ## Scoring Mockups
 
-![Autonomous Scoring](../mockups/autonomous_scoring.png)
-![Teleop Scoring](../mockups/teleop_scoring.png)
+![Autonomous Scoring](https://github.com/jhryniw/rr-livescore/wiki/mockups/autonomous_scoring.png)
+![Teleop Scoring](https://github.com/jhryniw/rr-livescore/wiki/mockups/teleop_scoring.png)
